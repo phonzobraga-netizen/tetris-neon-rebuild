@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris Neon Rebuild</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Outfit:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="kicker">Arcade Classic Rebuild</p>
+        <h1>Tetris Neon Rebuild</h1>
+        <p>Modern browser remake with hold, ghost piece projection, and level-based speed scaling.</p>
+      </header>
+
+      <section class="layout">
+        <div class="board-wrap">
+          <canvas id="board" width="420" height="840" aria-label="tetris board"></canvas>
+          <div id="overlay" class="overlay" hidden>
+            <h2>Game Over</h2>
+            <button id="restartBtn" type="button">Restart Run</button>
+          </div>
+        </div>
+
+        <aside class="panel">
+          <button id="startBtn" type="button">Start</button>
+          <button id="pauseBtn" type="button" disabled>Pause</button>
+
+          <div class="stats">
+            <p>Score <strong id="score">0</strong></p>
+            <p>Lines <strong id="lines">0</strong></p>
+            <p>Level <strong id="level">1</strong></p>
+            <p>Hold <strong id="hold">-</strong></p>
+            <p>Next <strong id="next">-</strong></p>
+          </div>
+
+          <p class="meta">Controls: <kbd>←</kbd>/<kbd>→</kbd> move, <kbd>↑</kbd> rotate, <kbd>↓</kbd> soft drop, <kbd>Space</kbd> hard drop, <kbd>C</kbd> hold.</p>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
